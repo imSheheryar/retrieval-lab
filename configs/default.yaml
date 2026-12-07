@@ -1,0 +1,51 @@
+seed: 42
+
+data:
+  dir: data
+  min_rating: 4
+  ope_frac: 0.2
+  min_interactions: 5
+
+als:
+  factors: [32, 64]
+  regularization: [0.01, 0.1]
+  iterations: 12
+  alpha: 1.0
+
+two_tower:
+  dim: 128
+  hidden: 256
+  epochs: 10
+  batch_size: 2048
+  lr: 0.002
+  weight_decay: 0.00001
+  temperature: 20.0
+  logq: true
+  patience: 3
+
+ranker:
+  n_estimators: 300
+  learning_rate: 0.05
+  num_leaves: 31
+  min_child_samples: 20
+  subsample: 0.9
+  colsample_bytree: 0.9
+
+eval:
+  k: 10
+  retrieval_k: 100
+  latency_users: 1000
+
+ope:
+  n_users: 3000
+  positions: 8
+  temperature_log: 0.5
+  temperature_target: 0.7
+  epsilon: 0.01
+  candidate_k: 200
+  seeds: 20
+  bootstrap: 500
+
+paths:
+  artifacts: artifacts
+  reports: reports

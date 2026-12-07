@@ -1,0 +1,32 @@
+[
+  {
+    "name": "base",
+    "dim": 64,
+    "hidden": 128,
+    "logq": true,
+    "val_ndcg@10": 0.029478448413771608,
+    "test_recall@100": 0.3422273781902552,
+    "test_coverage": 0.8706481743560713,
+    "epochs_run": 7
+  },
+  {
+    "name": "no_logq",
+    "dim": 64,
+    "hidden": 128,
+    "logq": false,
+    "val_ndcg@10": 0.015622777835667031,
+    "test_recall@100": 0.2078223400729201,
+    "test_coverage": 1.0,
+    "epochs_run": 5
+  },
+  {
+    "name": "wide",
+    "dim": 128,
+    "hidden": 256,
+    "logq": true,
+    "val_ndcg@10": 0.030973283002704088,
+    "test_recall@100": 0.35647994696718593,
+    "test_coverage": 0.8998018681007642,
+    "epochs_run": 8
+  }
+]

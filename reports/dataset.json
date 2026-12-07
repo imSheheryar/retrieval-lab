@@ -1,0 +1,13 @@
+{
+  "n_users": 6034,
+  "n_items": 3533,
+  "n_interactions": 575272,
+  "n_train": 448179,
+  "n_val": 6034,
+  "n_test": 6034,
+  "n_ope_users": 6034,
+  "n_ope_relevant": 115025,
+  "density": 0.021023380952599858,
+  "min_rating": 4,
+  "seed": 42
+}
